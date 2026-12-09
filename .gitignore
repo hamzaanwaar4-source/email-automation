@@ -5,6 +5,7 @@
 # ---- SECURITY: Never commit secrets ----
 .env
 .env.*
+!.env.example
 *.env
 
 # ---- Python ----
@@ -26,6 +27,8 @@ env/
 # ---- Database ----
 *.sqlite3
 db.sqlite3
+media/
+staticfiles/
 
 # ---- IDE ----
 .idea/
